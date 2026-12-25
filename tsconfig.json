@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "es2022", "lib": ["es2022", "dom", "dom.iterable"], "module": "esnext",
+    "moduleResolution": "bundler", "jsx": "preserve", "noEmit": true, "skipLibCheck": true,
+    "isolatedModules": true, "noImplicitAny": true, "noImplicitThis": true, "strictNullChecks": true,
+    "types": ["node", "vite/client"], "paths": { "@/*": ["./src/*"] }
+  },
+  "include": ["src", "vite.config.ts"]
+}
