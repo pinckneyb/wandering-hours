@@ -220,7 +220,7 @@ export function PapillonMovement({ time, balanceAngle, cutaway, reduced }: Props
         <text x={CX} y={CY - 103.5} textAnchor="middle" fontFamily="Georgia, serif" fontSize="22" fontWeight="600" fill="#f1c3a5" data-testid="text-papillon-hour">{hourText}</text>
         <rect x={CX - 24} y={CY - 126} width="48" height="8" rx="4" fill="#fff" opacity=".06" />
       </g>
-      <text x={CX} y={CY - 76} textAnchor="middle" fontFamily="'Fraunces', serif" fontSize="9" letterSpacing="4" fill="#d79c7c">BVLGARI · STUDY</text>
+      <text x={CX} y={CY - 66} textAnchor="middle" fontFamily="'Fraunces', serif" fontSize="7" letterSpacing="1.5" textLength="84" lengthAdjust="spacingAndGlyphs" fill="#d79c7c">BVLGARI · STUDY</text>
 
       {/* Minute semicircle */}
       <path d={`M${f(pt(R_SCALE + 2, 90)[0])} ${f(pt(R_SCALE + 2, 90)[1])} A${R_SCALE + 2} ${R_SCALE + 2} 0 0 1 ${f(pt(R_SCALE + 2, 270)[0])} ${f(pt(R_SCALE + 2, 270)[1])}`} fill="none" stroke="url(#pp-rg)" strokeWidth="1.2" />
@@ -275,7 +275,7 @@ export function PapillonMovement({ time, balanceAngle, cutaway, reduced }: Props
       </g>
 
       {/* Engraved signature, kept clear of the jumping-hour window. */}
-      <text x={CX} y={CY - 60} textAnchor="middle" fontFamily="Georgia, serif" fontSize="6.5" letterSpacing="2.6" fill="#b47a5e" opacity=".8">PAPILLON</text>
+      <text x={CX} y={CY - 58} textAnchor="middle" fontFamily="Georgia, serif" fontSize="5" letterSpacing="2" fill="#b47a5e" opacity=".8">PAPILLON</text>
 
       {/* Sapphire */}
       <path d={`M${CX - 140} ${CY - 30} A150 150 0 0 1 ${CX + 50} ${CY - 145} A170 170 0 0 0 ${CX - 140} ${CY - 30}Z`} fill="url(#pp-glass)" pointerEvents="none" />
